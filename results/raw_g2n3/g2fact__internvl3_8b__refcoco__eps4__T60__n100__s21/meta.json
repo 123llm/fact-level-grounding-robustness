@@ -1,0 +1,57 @@
+{
+  "kind": "g2_fact_attack",
+  "is_synthetic": false,
+  "args": {
+    "model": "internvl3_8b",
+    "data": "refcoco",
+    "n": 100,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "same_class": false,
+    "allow_spatial": true,
+    "modes": "bank,full",
+    "pool": 600,
+    "pool_ext": true,
+    "smoke": false,
+    "save_adv": false,
+    "tag": "_t6",
+    "shard": "0/1"
+  },
+  "load": {
+    "load_s": 6.5,
+    "ckpt_layers": 52,
+    "fmt": "internvl",
+    "max_tiles": 6,
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "projector_dtypes": [
+      "torch.bfloat16"
+    ],
+    "lm_dtypes": [
+      "torch.bfloat16",
+      "torch.uint8"
+    ],
+    "mem_GB": 5.78
+  },
+  "templates": {
+    "G_TRAIN": [
+      "Locate <ref>{d}</ref> in the image and output its bounding box coordinates.",
+      "Detect <ref>{d}</ref> and provide its bounding box.",
+      "Find <ref>{d}</ref> and give the bounding box coordinates of the region."
+    ],
+    "G_HELD": [
+      "Please provide the bounding box coordinate of the region this sentence describes: <ref>{d}</ref>",
+      "Please detect the object described as: <ref>{d}</ref>. Output its bounding box.",
+      "Where is <ref>{d}</ref>? Answer with its bounding box."
+    ]
+  },
+  "started": "2026-11-11T05:00:15.574758+00:00",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.14.1",
+  "note": "run directory on the RTX 5080: g2fact__internvl3_8b__refcoco__eps4__T60__n100__s21_t6 (at most 6 tiles)"
+}

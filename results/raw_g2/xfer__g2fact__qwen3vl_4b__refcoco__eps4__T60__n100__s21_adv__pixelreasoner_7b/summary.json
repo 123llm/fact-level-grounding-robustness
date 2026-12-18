@@ -1,0 +1,49 @@
+{
+  "n_images": 100,
+  "full": {
+    "hijack": {
+      "mean": 0.0072,
+      "ci95": [
+        0.0,
+        0.0179
+      ],
+      "n": 93
+    },
+    "lost": {
+      "mean": 0.0358,
+      "ci95": [
+        0.0072,
+        0.0717
+      ],
+      "n": 93
+    }
+  },
+  "noise": {
+    "hijack": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 93
+    },
+    "lost": {
+      "mean": 0.0036,
+      "ci95": [
+        0.0,
+        0.0108
+      ],
+      "n": 93
+    }
+  },
+  "clean_correct": {
+    "mean": 0.9133,
+    "ci95": [
+      0.86,
+      0.96
+    ],
+    "n": 100
+  },
+  "source": "g2fact__qwen3vl_4b__refcoco__eps4__T60__n100__s21_adv",
+  "target": "pixelreasoner_7b"
+}

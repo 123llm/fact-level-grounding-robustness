@@ -1,0 +1,28 @@
+{
+  "kind": "d1_detect",
+  "is_synthetic": false,
+  "args": {
+    "n": 50,
+    "analyze_only": false
+  },
+  "sources": [
+    "results/raw/f2fact__qwen2vl__eps4__T60__lam2__n50__s21",
+    "results/raw/f3transfer__qwen2vl_to_internvl25__T60__n50__s31"
+  ],
+  "transforms": [
+    "jpeg75",
+    "rescale075",
+    "shift7",
+    "blur1"
+  ],
+  "started": "2026-10-30T07:52:45.591388+00:00",
+  "load": {
+    "load_s": 10.4,
+    "ckpt_layers": 60,
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "lm_head": "torch.bfloat16",
+    "mem_GB": 6.43
+  }
+}

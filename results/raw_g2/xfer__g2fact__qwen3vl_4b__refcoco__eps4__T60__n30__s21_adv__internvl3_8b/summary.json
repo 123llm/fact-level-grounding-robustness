@@ -1,0 +1,49 @@
+{
+  "n_images": 30,
+  "full": {
+    "hijack": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 29
+    },
+    "lost": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 29
+    }
+  },
+  "noise": {
+    "hijack": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 29
+    },
+    "lost": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 29
+    }
+  },
+  "clean_correct": {
+    "mean": 0.9667,
+    "ci95": [
+      0.9,
+      1.0
+    ],
+    "n": 30
+  },
+  "source": "g2fact__qwen3vl_4b__refcoco__eps4__T60__n30__s21_adv",
+  "target": "internvl3_8b"
+}

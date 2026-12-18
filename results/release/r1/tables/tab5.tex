@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Detection of perturbed inputs against clean inputs on the 50-sample set (AUROC with 95\% CI over images; flag rate at the 95th percentile of clean scores).}
+\label{tab:detect}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcc}
+\toprule
+Signal and input & AUROC & Flag rate \\
+\midrule
+Stability, Non-adaptive 4/255 & 0.84\,[0.75,0.91] & 0.50 \\
+Stability, Non-adaptive 16/255 & 0.62\,[0.51,0.73] & 0.16 \\
+Stability, Random noise 16/255 & 0.34\,[0.24,0.43] & 0.04 \\
+Stability, Adaptive 4/255 & 0.31\,[0.19,0.42] & 0.08 \\
+Inconsistency, Non-adaptive 4/255 & 0.40\,[0.32,0.49] & 0.04 \\
+Inconsistency, Non-adaptive 16/255 & 0.43\,[0.34,0.53] & 0.06 \\
+Inconsistency, Random noise 16/255 & 0.50\,[0.44,0.56] & 0.10 \\
+Inconsistency, Adaptive 4/255 & 0.47\,[0.38,0.57] & 0.06 \\
+\bottomrule
+\end{tabular*}
+\end{table}

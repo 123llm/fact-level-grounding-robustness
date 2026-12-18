@@ -1,0 +1,36 @@
+{
+  "kind": "g2_detect",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen25vl_7b",
+    "data": "refcoco",
+    "n": 50,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "pool": 600,
+    "smoke": false,
+    "tag": "",
+    "shard": "0/1"
+  },
+  "load": {
+    "load_s": 12.6,
+    "ckpt_layers": 60,
+    "fmt": "q25",
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 6.44
+  },
+  "eot_transforms": [
+    "none",
+    "jpeg75(STE)",
+    "shift7",
+    "rescale0.75",
+    "blur1"
+  ],
+  "started": "2026-11-08T09:33:48.221372+00:00"
+}

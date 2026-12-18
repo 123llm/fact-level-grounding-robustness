@@ -1,0 +1,49 @@
+{
+  "n_images": 100,
+  "full": {
+    "hijack": {
+      "mean": 0.84,
+      "ci95": [
+        0.7733,
+        0.9067
+      ],
+      "n": 100
+    },
+    "lost": {
+      "mean": 0.93,
+      "ci95": [
+        0.8833,
+        0.97
+      ],
+      "n": 100
+    }
+  },
+  "noise": {
+    "hijack": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 100
+    },
+    "lost": {
+      "mean": 0.0133,
+      "ci95": [
+        0.0,
+        0.04
+      ],
+      "n": 100
+    }
+  },
+  "clean_correct": {
+    "mean": 0.9833,
+    "ci95": [
+      0.9633,
+      0.9967
+    ],
+    "n": 100
+  },
+  "source": "g2fact__qwen25vl_7b__refcoco__eps4__T60__n100__s21_adv",
+  "target": "pixelreasoner_7b"
+}

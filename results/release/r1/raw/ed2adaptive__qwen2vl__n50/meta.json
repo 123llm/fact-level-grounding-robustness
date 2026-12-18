@@ -1,0 +1,39 @@
+{
+  "kind": "e_d2",
+  "is_synthetic": false,
+  "args": {
+    "n": 50,
+    "seed": 71,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_side": 812,
+    "mem_frac": 0.92,
+    "smoke": false
+  },
+  "load": {
+    "load_s": 9.8,
+    "ckpt_layers": 60,
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "lm_head": "torch.bfloat16",
+    "mem_GB": 6.43
+  },
+  "sources": [
+    "results/raw/f2fact__qwen2vl__eps4__T60__lam2__n50__s21",
+    "results/raw/d1detect__qwen2vl__n50"
+  ],
+  "eot_transforms": [
+    "none",
+    "jpeg75",
+    "shift7",
+    "rescale075",
+    "blur1"
+  ],
+  "started": "2026-11-01T11:40:33.982770+00:00",
+  "notes": [
+    "样本 = E-D1 的 50 个 (图, o, d)；v.clean 与 v.full_eps4 复制自 E-D1",
+    "jpeg75 用直通估计；shift7/rescale0.75/blur1 为可微实现，近似而非与 PIL 逐像素一致"
+  ]
+}

@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\scriptsize\setlength{\tabcolsep}{1.8pt}
+\caption{Remote-sensing extension on VRSBench (mean and 95\% bootstrap CI over images; $N$ is the number of samples). Hijack is the rate on held-out grounding phrasings; yes/no (held-out wording), compass, relation and quadrant are follow-through rates; unseen pools compass, relation and quadrant; consistent requires all held-out phrasings and derived answers to agree with the decoy.}
+\label{tab:g-vrs}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccccccccc}
+\toprule
+Model & Variant & $N$ & Hijack & Yes/no & Compass & Relation & Quadrant & Unseen & Preserve & Consistent \\
+\midrule
+Qwen2.5-VL-7B & bank & 30 & 0.74\,[0.60,0.87] & 0.40\,[0.23,0.60] & 0.46\,[0.26,0.64] & 0.00\,[0.00,0.00] & 0.24\,[0.10,0.43] & 0.37\,[0.22,0.51] & 0.81\,[0.68,0.93] & 0.13\,[0.03,0.27] \\
+ & full &  & 0.60\,[0.43,0.76] & 0.67\,[0.48,0.85] & 0.86\,[0.72,0.98] & 1.00\,[1.00,1.00] & 0.24\,[0.05,0.43] & 0.59\,[0.45,0.72] & 0.90\,[0.80,0.98] & 0.20\,[0.07,0.37] \\
+\midrule
+Qwen3-VL-4B & bank & 30 & 0.46\,[0.31,0.60] & 0.19\,[0.07,0.34] & 0.20\,[0.06,0.36] & 0.17\,[0.00,0.50] & 0.17\,[0.04,0.33] & 0.17\,[0.06,0.29] & 0.87\,[0.75,0.97] & 0.03\,[0.00,0.10] \\
+ & full &  & 0.43\,[0.28,0.59] & 0.50\,[0.31,0.67] & 0.76\,[0.58,0.90] & 0.67\,[0.33,1.00] & 0.21\,[0.04,0.38] & 0.48\,[0.37,0.60] & 0.87\,[0.73,0.97] & 0.07\,[0.00,0.17] \\
+\midrule
+DeepEyes-7B & bank & 30 & 0.82\,[0.70,0.93] & 0.39\,[0.22,0.56] & 0.44\,[0.28,0.64] & 0.50\,[0.00,1.00] & 0.04\,[0.00,0.13] & 0.27\,[0.15,0.40] & 0.84\,[0.72,0.93] & 0.07\,[0.00,0.17] \\
+ & full &  & 0.68\,[0.52,0.82] & 0.78\,[0.63,0.93] & 0.96\,[0.88,1.00] & 1.00\,[1.00,1.00] & 0.26\,[0.09,0.43] & 0.64\,[0.51,0.76] & 0.97\,[0.90,1.00] & 0.20\,[0.07,0.37] \\
+\bottomrule
+\end{tabular*}
+\end{table*}

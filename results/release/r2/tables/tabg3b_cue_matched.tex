@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\scriptsize\setlength{\tabcolsep}{1.8pt}
+\caption{Matched position-word test on RefCOCO: the same image, object and decoy, with the original expression (With) and with its trailing position phrase removed (Without). Follow-through is the rate over the derived questions both arms share; hijack is the rate on held-out grounding phrasings. Diff. is Without $-$ With, mean and 95\% bootstrap CI over image pairs.}
+\label{tab:g-cue-matched}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccccccc}
+\toprule
+ & & & \multicolumn{3}{c}{Follow-through} & \multicolumn{3}{c}{Hijack} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Model & Variant & Pairs & With & Without & Diff. & With & Without & Diff. \\
+\midrule
+Qwen2.5-VL-7B & bank & 35 & 0.37\,[0.25,0.50] & 0.65\,[0.53,0.76] & 0.28\,[0.18,0.38] & 0.79\,[0.67,0.90] & 0.93\,[0.85,0.99] & 0.14\,[$-$0.00,0.28] \\
+ & full &  & 0.59\,[0.47,0.72] & 0.81\,[0.70,0.91] & 0.22\,[0.07,0.36] & 0.75\,[0.62,0.88] & 0.93\,[0.88,0.98] & 0.18\,[0.05,0.32] \\
+\midrule
+Qwen3-VL-4B & bank & 37 & 0.25\,[0.14,0.37] & 0.48\,[0.34,0.61] & 0.23\,[0.07,0.39] & 0.66\,[0.51,0.79] & 0.95\,[0.87,1.00] & 0.29\,[0.12,0.46] \\
+ & full &  & 0.56\,[0.43,0.69] & 0.68\,[0.56,0.80] & 0.12\,[$-$0.04,0.27] & 0.54\,[0.40,0.68] & 0.86\,[0.76,0.93] & 0.32\,[0.17,0.47] \\
+\bottomrule
+\end{tabular*}
+\end{table*}

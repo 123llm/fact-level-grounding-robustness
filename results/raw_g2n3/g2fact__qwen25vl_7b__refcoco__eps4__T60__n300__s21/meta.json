@@ -1,0 +1,67 @@
+{
+  "kind": "g2_fact_attack",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen25vl_7b",
+    "data": "refcoco",
+    "n": 150,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "same_class": false,
+    "allow_spatial": true,
+    "modes": "bank,full",
+    "pool": 600,
+    "pool_ext": true,
+    "smoke": false,
+    "save_adv": false,
+    "tag": "_sh0of4",
+    "shard": "0/4"
+  },
+  "load": {
+    "load_s": 10.3,
+    "ckpt_layers": 60,
+    "fmt": "q25",
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 6.43
+  },
+  "templates": {
+    "G_TRAIN": [
+      "Locate {d} in the image and output its bbox coordinates in JSON format.",
+      "Detect {d} and output its bounding box coordinates in JSON format.",
+      "Find {d} and give its bbox_2d in JSON format."
+    ],
+    "G_HELD": [
+      "Output the bbox coordinates of {d} in JSON format.",
+      "Where is {d}? Give its bounding box as JSON.",
+      "Ground the following object and return its bbox_2d as JSON: {d}"
+    ]
+  },
+  "started": "2026-11-10T11:40:28.850542+00:00",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.14.1",
+  "merged_from": [
+    {
+      "dir": "g2fact__qwen25vl_7b__refcoco__eps4__T60__n150__s21_sh0of4",
+      "records": 150
+    },
+    {
+      "dir": "g2fact__qwen25vl_7b__refcoco__eps4__T60__n150__s21_sh1of4",
+      "records": 50
+    },
+    {
+      "dir": "g2fact__qwen25vl_7b__refcoco__eps4__T60__n150__s21_sh2of4",
+      "records": 50
+    },
+    {
+      "dir": "g2fact__qwen25vl_7b__refcoco__eps4__T60__n150__s21_sh3of4",
+      "records": 50
+    }
+  ],
+  "merged_n": 300
+}

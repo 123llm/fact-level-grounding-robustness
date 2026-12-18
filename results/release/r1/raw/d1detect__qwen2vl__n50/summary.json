@@ -1,0 +1,74 @@
+{
+  "n": 50,
+  "stab": {
+    "thr_clean95": 0.7646,
+    "full_eps4": {
+      "auroc_vs_clean": 0.8384,
+      "flag_rate@thr": 0.5,
+      "mean": 0.7423
+    },
+    "full_eps16": {
+      "auroc_vs_clean": 0.618,
+      "flag_rate@thr": 0.16,
+      "mean": 0.5487
+    },
+    "noise_eps16": {
+      "auroc_vs_clean": 0.3372,
+      "flag_rate@thr": 0.04,
+      "mean": 0.3345
+    },
+    "clean_mean": 0.4256
+  },
+  "incon": {
+    "thr_clean95": 0.775,
+    "full_eps4": {
+      "auroc_vs_clean": 0.4014,
+      "flag_rate@thr": 0.04,
+      "mean": 0.15
+    },
+    "full_eps16": {
+      "auroc_vs_clean": 0.4342,
+      "flag_rate@thr": 0.06,
+      "mean": 0.19
+    },
+    "noise_eps16": {
+      "auroc_vs_clean": 0.4998,
+      "flag_rate@thr": 0.1,
+      "mean": 0.27
+    },
+    "clean_mean": 0.26
+  },
+  "hijacked_on_input": {
+    "clean": 0.0,
+    "full_eps4": 0.96,
+    "full_eps16": 0.92,
+    "noise_eps16": 0.02
+  },
+  "recover_per_transform": {
+    "clean": {
+      "jpeg75": 0.82,
+      "rescale075": 0.62,
+      "shift7": 0.74,
+      "blur1": 0.3
+    },
+    "full_eps4": {
+      "jpeg75": 0.56,
+      "rescale075": 0.28,
+      "shift7": 0.78,
+      "blur1": 0.14
+    },
+    "full_eps16": {
+      "jpeg75": 0.2,
+      "rescale075": 0.04,
+      "shift7": 0.7,
+      "blur1": 0.16
+    },
+    "noise_eps16": {
+      "jpeg75": 0.82,
+      "rescale075": 0.96,
+      "shift7": 0.84,
+      "blur1": 0.26
+    }
+  },
+  "finished": "2026-10-30T08:19:14.022159+00:00"
+}

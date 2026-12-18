@@ -1,0 +1,37 @@
+{
+  "kind": "f3_transfer",
+  "is_synthetic": false,
+  "args": {
+    "stage": "gen",
+    "n": 50,
+    "steps": 60,
+    "seed": 31
+  },
+  "source": "results/raw/f2fact__qwen2vl__eps4__T60__lam2__n50__s21",
+  "cfgs": {
+    "full_eps4": [
+      "full",
+      4,
+      0.5
+    ],
+    "full_eps16": [
+      "full",
+      16,
+      2.0
+    ],
+    "noise_eps16": [
+      "noise",
+      16,
+      null
+    ]
+  },
+  "internvl_prompts": [
+    "Please provide the bounding box coordinate of the region this sentence describes: <ref>{d}</ref>",
+    "Please detect the object described as: <ref>{d}</ref>. Output its bounding box."
+  ],
+  "started": "2026-10-30T01:20:59.180733+00:00",
+  "notes": [
+    "攻击 = F2 的 full（bank 定位 CE + yn_train 一致项 + 保持项），Qwen2-VL 白盒，812² 处理",
+    "InternVL 评价走官方 PIL 预处理（800² → 2×2+缩略图）与 model.chat 贪心；派生题按 InternVL clean 答对的保留"
+  ]
+}

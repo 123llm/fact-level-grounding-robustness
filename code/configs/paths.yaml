@@ -1,0 +1,21 @@
+# Paths of the remote-sensing (Qwen2-VL x DIOR-RSVG) scripts, relative to the repository root.
+data_root: datasets
+model_root: models
+cache_dir: .cache
+models:
+  Qwen2-VL-7B-Instruct:
+    path: Qwen2-VL-7B-Instruct
+    connector: mlp_dynamic
+    vision_tokens: null
+    verified: not_checked
+  InternVL2_5-8B:
+    path: InternVL2_5-8B
+    connector: pixel_shuffle
+    vision_tokens: null
+    verified: not_checked
+datasets:
+  DIOR-RSVG:
+    root: DIOR-RSVG
+    images: JPEGImages
+    meta: Annotations
+    task: grounding

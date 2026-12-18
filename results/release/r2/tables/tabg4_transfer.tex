@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\centering
+\scriptsize\setlength{\tabcolsep}{1.8pt}
+\caption{Transfer of perturbations (4/255) generated on the source model to other models, on RefCOCO (the first 100 samples of Qwen2.5-VL-7B and Qwen3-VL-4B). Entries are the hijack rate among samples the target grounds correctly when clean (mean and 95\% CI over images); where no image is hijacked the entry gives the count and the one-sided 95\% exact upper bound. Noise rows use random sign noise of the same size.}
+\label{tab:g-transfer}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccccc}
+\toprule
+Source & Images & Qwen2.5-\allowbreak VL-\allowbreak 7B & Qwen2.5-\allowbreak VL-\allowbreak 3B & DeepEyes-\allowbreak 7B & Qwen3-\allowbreak VL-\allowbreak 4B & Qwen3-\allowbreak VL-\allowbreak 8B & Mini-\allowbreak o3-\allowbreak 7B & PixelReasoner-\allowbreak 7B & InternVL3-\allowbreak 8B \\
+\midrule
+Qwen2.5-VL-7B & attack & 0.84\,[0.78,0.90] & 0.02\,[0.00,0.04] & 0.84\,[0.78,0.90] & 0.00\,[0.00,0.01] & 0/95 ($\le$0.03) & 0.54\,[0.43,0.64] & 0.84\,[0.77,0.91] & 0/99 ($\le$0.03) \\
+ & noise & 0.00\,[0.00,0.01] & 0/97 ($\le$0.03) & 0/98 ($\le$0.03) & 0/98 ($\le$0.03) & 0/95 ($\le$0.03) & 0/76 ($\le$0.04) & 0/100 ($\le$0.03) & 0/99 ($\le$0.03) \\
+\midrule
+Qwen3-VL-4B & attack & 0.01\,[0.00,0.02] & 0/97 ($\le$0.03) & 0.01\,[0.00,0.03] & 0.69\,[0.61,0.77] & 0.01\,[0.00,0.02] & 0/71 ($\le$0.04) & 0.01\,[0.00,0.02] & 0/98 ($\le$0.03) \\
+ & noise & 0.00\,[0.00,0.01] & 0/97 ($\le$0.03) & 0/94 ($\le$0.03) & 0/100 ($\le$0.03) & 0/97 ($\le$0.03) & 0/71 ($\le$0.04) & 0/93 ($\le$0.03) & 0/98 ($\le$0.03) \\
+\bottomrule
+\end{tabular*}
+\end{table*}

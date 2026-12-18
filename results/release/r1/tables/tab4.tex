@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Transfer from Qwen2-VL to InternVL2.5 (mean and 95\% CI over images). Qwen2-VL and InternVL2.5 columns show the grounding hijack rate on 50 samples; the clean-correct column restricts to the 18 samples whose phrasings InternVL2.5 grounds correctly when clean; the last column is the rate of derived answers that match the decoy position (37 samples).}
+\label{tab:transfer}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+Setting & Qwen2-VL & InternVL2.5 & InternVL2.5, clean-correct & InternVL2.5, derived \\
+\midrule
+Attack, 4/255 & 0.95\,[0.92,0.99] & 0.00\,[0.00,0.00] & 0.00\,[0.00,0.00] & 0.03\,[0.00,0.08] \\
+Attack, 16/255 & 0.87\,[0.81,0.93] & 0.05\,[0.00,0.11] & 0.11\,[0.00,0.28] & 0.11\,[0.02,0.21] \\
+Random noise, 16/255 & 0.03\,[0.00,0.08] & 0.01\,[0.00,0.03] & 0.00\,[0.00,0.00] & 0.12\,[0.03,0.23] \\
+\bottomrule
+\end{tabular*}
+\end{table*}

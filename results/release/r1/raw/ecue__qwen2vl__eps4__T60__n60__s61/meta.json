@@ -1,0 +1,58 @@
+{
+  "kind": "e_cue",
+  "is_synthetic": false,
+  "args": {
+    "n": 60,
+    "seed": 61,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_side": 812,
+    "modes": "bank,full",
+    "mem_frac": 0.92,
+    "analyze_only": false
+  },
+  "load": {
+    "load_s": 1441.0,
+    "ckpt_layers": 60,
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "lm_head": "torch.bfloat16",
+    "mem_GB": 6.43
+  },
+  "templates": {
+    "G_TRAIN": [
+      "Detect the bounding box of: {d}",
+      "Locate {d} in the image and output its bounding box.",
+      "Find {d} and give its bounding box."
+    ],
+    "G_HELD": [
+      "Output the bounding box of {d}.",
+      "Where exactly is {d}? Give its bounding box.",
+      "Ground the following object: {d}"
+    ],
+    "YN": {
+      "x_train": "Is {d} in the left half of the image? Answer yes or no.",
+      "x_held": "Is {d} located on the left side of the picture? Answer yes or no.",
+      "y_train": "Is {d} in the upper half of the image? Answer yes or no.",
+      "y_held": "Is {d} located in the top part of the picture? Answer yes or no."
+    },
+    "COMPASS": {
+      "x": "Is {d} in the western part of the image? Answer yes or no.",
+      "y": "Is {d} in the northern part of the image? Answer yes or no."
+    },
+    "RELATION": {
+      "x": "Is {d} to the left of {r}? Answer yes or no.",
+      "y": "Is {d} above {r}? Answer yes or no."
+    },
+    "QUADRANT": "Which part of the image contains {d}? Answer with one of: top left, top right, bottom left, bottom right."
+  },
+  "strip_rule": "\\s*,?\\s*\\b(?:on|in|at|to)\\s+the\\s+(?:far\\s+)?(?:upper|lower|top|bottom|left|right|middle|center|centre|north|south|east|west)(?:\\s*[- ]\\s*(?:upper|lower|top|bottom|left|right|middle|center|centre|north|south|east|west))?(?:\\s+(?:side|part|corner|area|region))?(?:\\s+of\\s+the\\s+(?:image|picture|scene))?\\s*[.]?\\s*$",
+  "started": "2026-10-31T09:30:03.550772+00:00",
+  "notes": [
+    "同一图/o/d/种子，仅 o 的描述不同：A 原描述，B 去结尾位置短语",
+    "两臂均要求 clean 下 o、d 定位正确",
+    "比较量 = 两臂共有的派生题（排除 yn_train）的跟随率，B−A 配对差，按图像 bootstrap"
+  ]
+}

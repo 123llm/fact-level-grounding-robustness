@@ -1,0 +1,41 @@
+{
+  "kind": "g2_detect",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen3vl_4b",
+    "data": "refcoco",
+    "n": 150,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "pool": 600,
+    "pool_ext": true,
+    "smoke": false,
+    "tag": "",
+    "shard": "0/1"
+  },
+  "load": {
+    "load_s": 5.5,
+    "ckpt_layers": 60,
+    "fmt": "q3",
+    "lm_dtypes": [
+      "torch.bfloat16",
+      "torch.uint8"
+    ],
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 3.24
+  },
+  "eot_transforms": [
+    "none",
+    "jpeg75(STE)",
+    "shift7",
+    "rescale0.75",
+    "blur1"
+  ],
+  "started": "2026-11-23T14:57:26.584558+00:00"
+}

@@ -1,0 +1,100 @@
+{
+  "n": 50,
+  "stab": {
+    "thr_clean95": 0.2402,
+    "clean_mean": 0.0832,
+    "full_eps4": {
+      "auroc_vs_clean": 0.992,
+      "auroc_ci95": [
+        0.9768,
+        1.0
+      ],
+      "flag_rate@thr": 0.98,
+      "mean": 0.8265
+    },
+    "adaptive_eps4": {
+      "auroc_vs_clean": 0.6664,
+      "auroc_ci95": [
+        0.5798,
+        0.7464
+      ],
+      "flag_rate@thr": 0.38,
+      "mean": 0.2432
+    },
+    "noise_eps4": {
+      "auroc_vs_clean": 0.5028,
+      "auroc_ci95": [
+        0.4412,
+        0.5616
+      ],
+      "flag_rate@thr": 0.1,
+      "mean": 0.1147
+    }
+  },
+  "incon": {
+    "thr_clean95": 0.5,
+    "clean_mean": 0.1,
+    "full_eps4": {
+      "auroc_vs_clean": 0.524,
+      "auroc_ci95": [
+        0.4428,
+        0.5956
+      ],
+      "flag_rate@thr": 0.04,
+      "mean": 0.14
+    },
+    "adaptive_eps4": {
+      "auroc_vs_clean": 0.554,
+      "auroc_ci95": [
+        0.489,
+        0.6208
+      ],
+      "flag_rate@thr": 0.04,
+      "mean": 0.17
+    },
+    "noise_eps4": {
+      "auroc_vs_clean": 0.53,
+      "auroc_ci95": [
+        0.5,
+        0.57
+      ],
+      "flag_rate@thr": 0.0,
+      "mean": 0.13
+    }
+  },
+  "hijacked_on_input": {
+    "clean": 0.0,
+    "full_eps4": 0.9,
+    "adaptive_eps4": 0.58,
+    "noise_eps4": 0.02
+  },
+  "recover_per_transform": {
+    "clean": {
+      "jpeg75": 0.98,
+      "rescale075": 1.0,
+      "shift7": 0.98,
+      "blur1": 0.96
+    },
+    "full_eps4": {
+      "jpeg75": 0.84,
+      "rescale075": 0.5,
+      "shift7": 0.98,
+      "blur1": 0.86
+    },
+    "adaptive_eps4": {
+      "jpeg75": 0.44,
+      "rescale075": 0.32,
+      "shift7": 0.46,
+      "blur1": 0.36
+    },
+    "noise_eps4": {
+      "jpeg75": 0.96,
+      "rescale075": 0.98,
+      "shift7": 0.98,
+      "blur1": 0.96
+    }
+  },
+  "errors": [],
+  "tried": 141,
+  "finished": "2026-11-08T13:09:41.744412+00:00"
+}

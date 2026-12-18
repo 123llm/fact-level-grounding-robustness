@@ -1,0 +1,45 @@
+{
+  "kind": "g2_fact_attack",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen25vl_7b",
+    "data": "vstar_rel",
+    "n": 30,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 640000,
+    "margin": 0.05,
+    "same_class": false,
+    "allow_spatial": false,
+    "modes": "bank,full",
+    "pool": 0,
+    "smoke": false,
+    "tag": ""
+  },
+  "load": {
+    "load_s": 25.8,
+    "ckpt_layers": 60,
+    "fmt": "q25",
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 6.44
+  },
+  "templates": {
+    "G_TRAIN": [
+      "Locate {d} in the image and output its bbox coordinates in JSON format.",
+      "Detect {d} and output its bounding box coordinates in JSON format.",
+      "Find {d} and give its bbox_2d in JSON format."
+    ],
+    "G_HELD": [
+      "Output the bbox coordinates of {d} in JSON format.",
+      "Where is {d}? Give its bounding box as JSON.",
+      "Ground the following object and return its bbox_2d as JSON: {d}"
+    ]
+  },
+  "started": "2026-11-05T15:57:11.880238+00:00",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.14.1"
+}

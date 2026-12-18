@@ -1,0 +1,96 @@
+{
+  "kind": "g2_defense_pilot",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen25vl_7b",
+    "checker": "qwen3vl_4b",
+    "data": "refcoco",
+    "n": 25,
+    "seed": 21,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "pool": 600,
+    "pool_ext": true,
+    "variants": "clean,noise,bank,full,adaptive_d1,adaptive_d2",
+    "save_adv": true,
+    "smoke": false,
+    "tag": "_sh0of2",
+    "shard": "0/2"
+  },
+  "load": {
+    "victim": {
+      "load_s": 6.6,
+      "ckpt_layers": 60,
+      "fmt": "q25",
+      "lm_dtypes": [
+        "torch.bfloat16",
+        "torch.uint8"
+      ],
+      "visual_dtypes": [
+        "torch.bfloat16"
+      ],
+      "mem_GB": 6.43
+    },
+    "checker": {
+      "load_s": 3.0,
+      "ckpt_layers": 60,
+      "fmt": "q3",
+      "lm_dtypes": [
+        "torch.bfloat16",
+        "torch.uint8"
+      ],
+      "visual_dtypes": [
+        "torch.bfloat16"
+      ],
+      "mem_GB": 9.67
+    }
+  },
+  "d1_pool": {
+    "sides": {
+      "x_lo": [
+        "left half",
+        "left side",
+        "left part",
+        "western part"
+      ],
+      "x_hi": [
+        "right half",
+        "right side",
+        "right part",
+        "eastern part"
+      ],
+      "y_lo": [
+        "upper half",
+        "top part",
+        "upper part",
+        "northern part"
+      ],
+      "y_hi": [
+        "lower half",
+        "bottom part",
+        "lower part",
+        "southern part"
+      ]
+    },
+    "frames": [
+      "Is {d} in the {s} of the image? Answer yes or no.",
+      "Is {d} located in the {s} of the picture? Answer yes or no.",
+      "Does {d} appear in the {s} of the photo? Answer yes or no."
+    ],
+    "quadrant": [
+      "Which part of the image contains {d}? Answer with one of: top left, top right, bottom left, bottom right.",
+      "In which quadrant of the image is {d}? Answer with one of: top left, top right, bottom left, bottom right."
+    ],
+    "reground": [
+      "Where is {d}? Give its bounding box as JSON.",
+      "Ground the following object and return its bbox_2d as JSON: {d}",
+      "Please give the bounding box of {d} in JSON format.",
+      "Return the bbox_2d of {d} as JSON."
+    ]
+  },
+  "started": "2026-11-23T02:02:26.281004+00:00",
+  "torch": "2.13.0+cu130"
+}

@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516pt" height="232pt" viewBox="0 0 516 232" font-family="Times New Roman, Times, serif">
+<title>Box hijack versus fact change</title>
+<rect width="516" height="232" fill="#FFFFFF"/>
+<g id="panel-a">
+<circle cx="23" cy="47" r="13" fill="#2B2B2B" stroke="#222222" stroke-width="1.0"/>
+<path d="M14 47 Q23 38 32 47 Q32 56 23 57 Q14 56 14 47 Z" fill="#111111" stroke="#111111" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="19" cy="48" r="1.7" fill="#E02020" stroke="#E02020" stroke-width="0.2"/>
+<circle cx="27" cy="48" r="1.7" fill="#E02020" stroke="#E02020" stroke-width="0.2"/>
+<path d="M9 76 Q23 58 37 76 Z" fill="#2B2B2B" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="6" y="70" width="34" height="18" rx="2" fill="#DDE3EA" stroke="#222222" stroke-width="1.0"/>
+<path d="M3 88 H43" fill="none" stroke="#222222" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="23" cy="79" r="3.6" fill="#E02020" stroke="#222222" stroke-width="0.7"/>
+<text x="23" y="100" font-size="8" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Attacker</text>
+<text x="63" y="52" font-size="7.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">Perturb</text>
+<path d="M46 62.519999999999996 H73 V59.0 L82 67 L73 75.0 V71.48 H46 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 27 V35" fill="none" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112" cy="26" r="2.8" fill="#E02020" stroke="#222222" stroke-width="0.8"/>
+<rect x="92" y="35" width="40" height="26" rx="8" fill="#9CC9E8" stroke="#222222" stroke-width="1.2"/>
+<circle cx="104" cy="47" r="5.2" fill="#FFFFFF" stroke="#222222" stroke-width="1.0"/>
+<circle cx="120" cy="47" r="5.2" fill="#FFFFFF" stroke="#222222" stroke-width="1.0"/>
+<circle cx="105" cy="47.5" r="2.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<circle cx="121" cy="47.5" r="2.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<rect x="96" y="64" width="32" height="22" rx="5" fill="#9CC9E8" stroke="#222222" stroke-width="1.2"/>
+<rect x="101" y="70" width="10" height="8" rx="2" fill="#7FD1D1" stroke="#222222" stroke-width="0.8"/>
+<path d="M116 72 H123 M116 77 H123" fill="none" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="100" font-size="8" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Victim LVLM</text>
+<text x="112" y="109" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">(white-box)</text>
+<text x="152" y="52" font-size="7.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">per image</text>
+<path d="M137 62.519999999999996 H164 V59.0 L173 67 L164 75.0 V71.48 H137 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="180" y="16" width="120" height="90" rx="8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.6"/>
+<text x="240" y="29" font-size="8" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Perturbed image</text>
+<rect x="190" y="36" width="74" height="56" rx="2" fill="#EEF2F0" stroke="#9A9A9A" stroke-width="0.8"/>
+<circle cx="193" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="193" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="199" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="205" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="211" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="217" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="223" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="229" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="235" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="241" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="247" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="253" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="259" cy="88" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="40" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="48" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="56" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="64" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="72" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="80" r="0.7" fill="#D55E00"/>
+<circle cx="265" cy="88" r="0.7" fill="#D55E00"/>
+<rect x="204.8" y="48.32" width="14.8" height="9.520000000000001" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="235.88" y="68.47999999999999" width="14.8" height="9.520000000000001" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<text x="203.8" y="45.32" font-size="7" font-weight="bold" font-style="italic" fill="#0072B2" text-anchor="start">o</text>
+<text x="252.68" y="84.99999999999999" font-size="7" font-weight="bold" font-style="italic" fill="#D55E00" text-anchor="start">d</text>
+<rect x="202.8" y="46.32" width="17" height="12" rx="1" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+<rect x="233.88" y="66.47999999999999" width="17" height="12" rx="1" fill="none" stroke="#D55E00" stroke-width="1.4"/>
+<path d="M219.8 52.32 C240.8 52.32 221.88 88.47999999999999 232.88 73.47999999999999" fill="none" stroke="#D55E00" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<path d="M233.88 73.47999999999999 l-5.5 -2.2 l1.4 5.6 z" fill="#D55E00"/>
+<text x="282" y="62" font-size="7.5" font-weight="normal" font-style="italic" fill="#D55E00" text-anchor="middle">x + &#948;</text>
+<text x="282" y="72" font-size="6.5" font-weight="normal" font-style="normal" fill="#D55E00" text-anchor="middle">&#8214;&#948;&#8214;&#8734; &#8804; &#949;</text>
+<text x="240" y="101" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">o: referred, d: decoy</text>
+<text x="318" y="52" font-size="7.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">Query</text>
+<path d="M304 62.519999999999996 H325 V59.0 L334 67 L325 75.0 V71.48 H304 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="346" y="18" width="164" height="26" rx="5" fill="#FBE9DF" stroke="#D55E00" stroke-width="1.2"/>
+<text x="352" y="29" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="start">Box moves to decoy, answer follows</text>
+<text x="352" y="39" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">fact altered</text>
+<circle cx="497" cy="31" r="9" fill="#F4B6A0" stroke="#222222" stroke-width="0.9"/>
+<circle cx="494" cy="29" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<circle cx="500" cy="29" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<path d="M493.5 36 Q497 32.5 500.5 36" fill="none" stroke="#222222" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 67 L346 31" fill="none" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<rect x="346" y="48" width="164" height="26" rx="5" fill="#E7F5EA" stroke="#009E73" stroke-width="1.2"/>
+<text x="352" y="59" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="start">Box moves to decoy, answer stays at o</text>
+<text x="352" y="69" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">fact intact</text>
+<circle cx="497" cy="61" r="9" fill="#BDE5C8" stroke="#222222" stroke-width="0.9"/>
+<circle cx="494" cy="59" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<circle cx="500" cy="59" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<path d="M493.5 63.5 Q497 67.5 500.5 63.5" fill="none" stroke="#222222" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 67 L346 61" fill="none" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<rect x="346" y="78" width="164" height="26" rx="5" fill="#F0F0F0" stroke="#9A9A9A" stroke-width="1.2"/>
+<text x="352" y="89" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="start">Box stays on o</text>
+<text x="352" y="99" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">attack does not move the box</text>
+<circle cx="497" cy="91" r="9" fill="#E4E4E4" stroke="#222222" stroke-width="0.9"/>
+<circle cx="494" cy="89" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<circle cx="500" cy="89" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<path d="M494 95 H500" fill="none" stroke="#222222" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 67 L346 91" fill="none" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<path d="M334 67 H338" fill="none" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="258" y="124" font-size="8.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">(a)  A box hijack does not by itself say whether the object&#8217;s reported position changed.</text>
+</g>
+<path d="M6 132 H510" stroke="#9A9A9A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M262 140 V222" stroke="#9A9A9A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<g id="panel-b">
+<circle cx="25" cy="154" r="10" fill="#F6D8B8" stroke="#222222" stroke-width="1.0"/>
+<path d="M16 152 Q25 141 34 152 Q25 148 16 152 Z" fill="#2B2B2B" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="21.5" cy="155" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<circle cx="28.5" cy="155" r="1.0" fill="#222222" stroke="#222222" stroke-width="0.3"/>
+<path d="M22 159 Q25 161 28 159" fill="none" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 184 Q25 162 40 184 Z" fill="#3E7CB1" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="177" width="28" height="14" rx="2" fill="#DDE3EA" stroke="#222222" stroke-width="1.0"/>
+<path d="M8 191 H42" fill="none" stroke="#222222" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="198" font-size="7.5" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Evaluator</text>
+<rect x="52" y="142" width="66" height="48" rx="6" fill="#F4F4F4" stroke="#777777" stroke-width="1.2" stroke-dasharray="4 2"/>
+<text x="85" y="153" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Held-out</text>
+<text x="85" y="161" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">phrasings</text>
+<rect x="58" y="168" width="18" height="18" rx="2" fill="#EEF2F0" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="61.6" y="171.96" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="69.16" y="178.44" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="78" y="168" width="18" height="18" rx="2" fill="#EEF2F0" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="81.6" y="171.96" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="89.16" y="178.44" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="98" y="168" width="18" height="18" rx="2" fill="#EEF2F0" stroke="#9A9A9A" stroke-width="0.8"/>
+<rect x="101.6" y="171.96" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<rect x="109.16" y="178.44" width="3.6" height="3.06" rx="1" fill="#8A9A8F" stroke="#5F6E64" stroke-width="0.5"/>
+<path d="M122 162.08 H139 V159.0 L148 166 L139 173.0 V169.92 H122 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150" y="152" width="100" height="30" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+<text x="200" y="164" font-size="7" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">IoU(box, decoy) &#8805; 0.5 ?</text>
+<rect x="160" y="169" width="80" height="10" rx="5" fill="#FBE9DF" stroke="#D55E00" stroke-width="0.8"/>
+<text x="200" y="177" font-size="6.5" font-weight="bold" font-style="normal" fill="#D55E00" text-anchor="middle">counted as success</text>
+<path d="M6 214 L11.5 205 L17 214 Z" fill="#F7D154" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="11.5" y="213" font-size="6.5" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">!</text>
+<text x="20" y="213" font-size="7" font-weight="normal" font-style="normal" fill="#222222" text-anchor="start">answers unchecked</text>
+<path d="M88 214 L93.5 205 L99 214 Z" fill="#F7D154" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="93.5" y="213" font-size="6.5" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">!</text>
+<text x="102" y="213" font-size="7" font-weight="normal" font-style="normal" fill="#222222" text-anchor="start">other objects unchecked</text>
+<path d="M200 214 L205.5 205 L211 214 Z" fill="#F7D154" stroke="#222222" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205.5" y="213" font-size="6.5" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">!</text>
+<text x="214" y="213" font-size="7" font-weight="normal" font-style="normal" fill="#222222" text-anchor="start">text cues</text>
+<text x="130" y="228" font-size="8.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">(b)  Scoring the box alone.</text>
+</g>
+<g id="panel-c">
+<rect x="272" y="142" width="74" height="48" rx="8" fill="#E3F3EE" stroke="#009E73" stroke-width="1.4" stroke-dasharray="4 2"/>
+<text x="309" y="154" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Held-out phrasings</text>
+<text x="309" y="163" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">+ derived questions</text>
+<text x="309" y="172" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">yes/no, compass,</text>
+<text x="309" y="181" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">relation, quadrant</text>
+<path d="M350 162.08 H367 V159.0 L376 166 L367 173.0 V169.92 H350 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="382" y="143" width="70" height="11.5" rx="5.5" fill="#FBE9DF" stroke="#D55E00" stroke-width="1.0"/>
+<text x="417" y="151.4" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Hijack</text>
+<rect x="382" y="156" width="70" height="11.5" rx="5.5" fill="#E7F5EA" stroke="#009E73" stroke-width="1.0"/>
+<text x="417" y="164.4" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Follow-through</text>
+<rect x="382" y="169" width="70" height="11.5" rx="5.5" fill="#E8EEF7" stroke="#0072B2" stroke-width="1.0"/>
+<text x="417" y="177.4" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Preserve</text>
+<rect x="382" y="182" width="70" height="11.5" rx="5.5" fill="#F0F0F0" stroke="#777777" stroke-width="1.0"/>
+<text x="417" y="190.4" font-size="7" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">Consistent</text>
+<text x="458" y="150" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">box moved</text>
+<text x="458" y="163" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">fact followed</text>
+<text x="458" y="176" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">others intact</text>
+<text x="458" y="189" font-size="6.5" font-weight="normal" font-style="normal" fill="#555555" text-anchor="start">answers agree</text>
+<text x="387" y="228" font-size="8.5" font-weight="normal" font-style="normal" fill="#222222" text-anchor="middle">(c)  Fact-level measures on held-out phrasings and question types.</text>
+</g>
+</svg>

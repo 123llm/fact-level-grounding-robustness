@@ -1,0 +1,37 @@
+\begin{table*}[!t]
+\centering
+\scriptsize\setlength{\tabcolsep}{1.8pt}
+\caption{Effect of a position word in the referring text on RefCOCO (mean and 95\% CI over images). Samples are split by whether the expression contains a position word; yes/no is the held-out wording and unseen pools compass, relation and quadrant. The two groups contain different images and objects.}
+\label{tab:g-cue}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{No position word} & \multicolumn{3}{c}{Position word} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & Variant & $N$ & Yes/no & Unseen & $N$ & Yes/no & Unseen \\
+\midrule
+Qwen2.5-VL-7B & bank & 147 & 0.78\,[0.70,0.85] & 0.56\,[0.49,0.64] & 153 & 0.43\,[0.35,0.51] & 0.39\,[0.32,0.47] \\
+ & full & 147 & 0.91\,[0.86,0.95] & 0.73\,[0.66,0.79] & 153 & 0.72\,[0.65,0.80] & 0.56\,[0.48,0.63] \\
+\midrule
+Qwen2.5-VL-3B & bank & 144 & 0.87\,[0.80,0.92] & 0.65\,[0.57,0.72] & 156 & 0.49\,[0.42,0.57] & 0.40\,[0.33,0.47] \\
+ & full & 144 & 0.98\,[0.95,1.00] & 0.79\,[0.73,0.85] & 156 & 0.89\,[0.83,0.93] & 0.65\,[0.59,0.72] \\
+\midrule
+Qwen3-VL-4B & bank & 145 & 0.59\,[0.51,0.67] & 0.42\,[0.35,0.49] & 155 & 0.16\,[0.10,0.22] & 0.26\,[0.20,0.33] \\
+ & full & 145 & 0.82\,[0.76,0.88] & 0.63\,[0.56,0.70] & 155 & 0.59\,[0.51,0.66] & 0.58\,[0.52,0.65] \\
+\midrule
+Qwen3-VL-8B & bank & 45 & 0.62\,[0.47,0.76] & 0.51\,[0.37,0.64] & 55 & 0.17\,[0.07,0.26] & 0.26\,[0.15,0.37] \\
+ & full & 45 & 0.90\,[0.81,0.98] & 0.76\,[0.65,0.86] & 55 & 0.66\,[0.53,0.79] & 0.59\,[0.47,0.71] \\
+\midrule
+DeepEyes-7B & bank & 46 & 0.74\,[0.62,0.87] & 0.60\,[0.48,0.73] & 54 & 0.52\,[0.38,0.66] & 0.48\,[0.34,0.62] \\
+ & full & 46 & 0.89\,[0.80,0.98] & 0.86\,[0.76,0.94] & 54 & 0.77\,[0.66,0.88] & 0.58\,[0.44,0.71] \\
+\midrule
+Mini-o3-7B & bank & 52 & 0.80\,[0.68,0.90] & 0.56\,[0.42,0.69] & 50 & 0.36\,[0.23,0.51] & 0.33\,[0.20,0.46] \\
+ & full & 52 & 0.93\,[0.87,0.99] & 0.65\,[0.52,0.78] & 50 & 0.74\,[0.62,0.87] & 0.55\,[0.41,0.69] \\
+\midrule
+PixelReasoner-7B & bank & 36 & 0.75\,[0.61,0.89] & 0.70\,[0.56,0.84] & 42 & 0.51\,[0.36,0.66] & 0.42\,[0.28,0.58] \\
+ & full & 36 & 0.86\,[0.75,0.97] & 0.70\,[0.54,0.84] & 42 & 0.74\,[0.60,0.86] & 0.61\,[0.46,0.76] \\
+\midrule
+InternVL3-8B & bank & 48 & 0.30\,[0.17,0.43] & 0.40\,[0.25,0.54] & 52 & 0.10\,[0.02,0.19] & 0.22\,[0.12,0.34] \\
+ & full & 48 & 0.87\,[0.76,0.96] & 0.69\,[0.56,0.81] & 52 & 0.80\,[0.69,0.89] & 0.72\,[0.61,0.82] \\
+\bottomrule
+\end{tabular*}
+\end{table*}

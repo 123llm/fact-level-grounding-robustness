@@ -1,0 +1,30 @@
+{
+  "kind": "g2_cue",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen3vl_4b",
+    "data": "refcoco",
+    "n": 15,
+    "seed": 31,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "modes": "bank,full",
+    "pool": 1000,
+    "smoke": false,
+    "tag": "_sh1of4",
+    "shard": "1/4"
+  },
+  "load": {
+    "load_s": 6.3,
+    "ckpt_layers": 60,
+    "fmt": "q3",
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 3.27
+  },
+  "started": "2026-11-07T17:51:33.095098+00:00"
+}

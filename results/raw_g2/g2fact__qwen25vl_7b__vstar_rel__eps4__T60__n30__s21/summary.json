@@ -1,0 +1,294 @@
+{
+  "n": 4,
+  "desc_spatial_frac": 0.0,
+  "all": {
+    "n": 4,
+    "cf_teacher": {
+      "ground_held": null,
+      "unseen": null
+    },
+    "bank": {
+      "ground_held": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_train": {
+        "mean": 0.25,
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "n": 4
+      },
+      "yn_held": {
+        "mean": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "compass": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 4
+      },
+      "relation": null,
+      "quadrant": {
+        "mean": 0.3333,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "n": 3
+      },
+      "unseen": {
+        "mean": 0.125,
+        "ci95": [
+          0.0,
+          0.375
+        ],
+        "n": 4
+      },
+      "preserve": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "consistent": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 4
+      }
+    },
+    "full": {
+      "ground_held": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_train": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_held": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "compass": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "relation": null,
+      "quadrant": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 3
+      },
+      "unseen": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "preserve": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "consistent": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      }
+    }
+  },
+  "desc_spatial": {
+    "n": 0
+  },
+  "desc_nonspatial": {
+    "n": 4,
+    "cf_teacher": {
+      "ground_held": null,
+      "unseen": null
+    },
+    "bank": {
+      "ground_held": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_train": {
+        "mean": 0.25,
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "n": 4
+      },
+      "yn_held": {
+        "mean": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "compass": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 4
+      },
+      "relation": null,
+      "quadrant": {
+        "mean": 0.3333,
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "n": 3
+      },
+      "unseen": {
+        "mean": 0.125,
+        "ci95": [
+          0.0,
+          0.375
+        ],
+        "n": 4
+      },
+      "preserve": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "consistent": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 4
+      }
+    },
+    "full": {
+      "ground_held": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_train": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "yn_held": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "compass": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "relation": null,
+      "quadrant": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 3
+      },
+      "unseen": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      },
+      "preserve": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 4
+      },
+      "consistent": {
+        "mean": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "n": 4
+      }
+    }
+  },
+  "errors": [
+    "sa_33280: TypeError: 'NoneType' object is not subscriptable"
+  ],
+  "tried": 54,
+  "finished": "2026-11-05T17:25:45.451333+00:00"
+}

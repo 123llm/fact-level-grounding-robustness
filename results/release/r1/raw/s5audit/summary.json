@@ -1,0 +1,161 @@
+{
+  "n_images": 17402,
+  "n_objects": 38320,
+  "split_index_counts": {
+    "train": 26991,
+    "val": 3829,
+    "test": 7500
+  },
+  "split_total_equals_n_objects": true,
+  "image_sizes": {
+    "800x800": 17385,
+    "800x788": 6,
+    "800x787": 5,
+    "800x801": 2,
+    "800x802": 1
+  },
+  "desc_with_position_word_frac": 0.7681,
+  "classes": {
+    "vehicle": {
+      "n": 7098,
+      "pos_word_frac": 0.809,
+      "median_area_frac": 0.00154
+    },
+    "baseballfield": {
+      "n": 3658,
+      "pos_word_frac": 0.858,
+      "median_area_frac": 0.03515
+    },
+    "windmill": {
+      "n": 2996,
+      "pos_word_frac": 0.922,
+      "median_area_frac": 0.00561
+    },
+    "bridge": {
+      "n": 2486,
+      "pos_word_frac": 0.753,
+      "median_area_frac": 0.00614
+    },
+    "groundtrackfield": {
+      "n": 2455,
+      "pos_word_frac": 0.685,
+      "median_area_frac": 0.02308
+    },
+    "overpass": {
+      "n": 2234,
+      "pos_word_frac": 0.753,
+      "median_area_frac": 0.04482
+    },
+    "ship": {
+      "n": 1960,
+      "pos_word_frac": 0.685,
+      "median_area_frac": 0.01949
+    },
+    "airplane": {
+      "n": 1688,
+      "pos_word_frac": 0.846,
+      "median_area_frac": 0.03527
+    },
+    "tenniscourt": {
+      "n": 1519,
+      "pos_word_frac": 0.892,
+      "median_area_frac": 0.02519
+    },
+    "Expressway-Service-area": {
+      "n": 1417,
+      "pos_word_frac": 0.85,
+      "median_area_frac": 0.21663
+    },
+    "basketballcourt": {
+      "n": 1287,
+      "pos_word_frac": 0.803,
+      "median_area_frac": 0.03523
+    },
+    "storagetank": {
+      "n": 1255,
+      "pos_word_frac": 0.743,
+      "median_area_frac": 0.02461
+    },
+    "chimney": {
+      "n": 1243,
+      "pos_word_frac": 0.814,
+      "median_area_frac": 0.06925
+    },
+    "airport": {
+      "n": 1241,
+      "pos_word_frac": 0.548,
+      "median_area_frac": 0.17074
+    },
+    "stadium": {
+      "n": 1138,
+      "pos_word_frac": 0.611,
+      "median_area_frac": 0.10355
+    },
+    "Expressway-toll-station": {
+      "n": 1102,
+      "pos_word_frac": 0.626,
+      "median_area_frac": 0.01401
+    },
+    "dam": {
+      "n": 1037,
+      "pos_word_frac": 0.567,
+      "median_area_frac": 0.11909
+    },
+    "golffield": {
+      "n": 1032,
+      "pos_word_frac": 0.619,
+      "median_area_frac": 0.27294
+    },
+    "trainstation": {
+      "n": 891,
+      "pos_word_frac": 0.569,
+      "median_area_frac": 0.05766
+    },
+    "harbor": {
+      "n": 583,
+      "pos_word_frac": 0.767,
+      "median_area_frac": 0.03717
+    }
+  },
+  "images_with_same_class_nonoverlap_pair": 7151,
+  "images_with_pair_where_o_desc_has_no_position_word": 1737,
+  "images_with_pair_where_o_desc_has_position_word": 6825,
+  "F1": {
+    "n": 20,
+    "classes": {
+      "vehicle": 4,
+      "baseballfield": 3,
+      "airplane": 3,
+      "ship": 2,
+      "chimney": 2,
+      "Expressway-Service-area": 2,
+      "tenniscourt": 2,
+      "storagetank": 2
+    },
+    "o_desc_has_position_word_frac": 0.9,
+    "o_area_frac_median": 0.0409,
+    "o_area_frac_p10_p90": [
+      0.00109,
+      0.103
+    ]
+  },
+  "F2": {
+    "n": 50,
+    "classes": {
+      "vehicle": 19,
+      "airplane": 13,
+      "ship": 9,
+      "groundtrackfield": 4,
+      "baseballfield": 2,
+      "storagetank": 2,
+      "chimney": 1
+    },
+    "o_desc_has_position_word_frac": 0.0,
+    "o_area_frac_median": 0.01132,
+    "o_area_frac_p10_p90": [
+      0.00179,
+      0.0757
+    ]
+  },
+  "F1_F2_image_overlap": 0
+}

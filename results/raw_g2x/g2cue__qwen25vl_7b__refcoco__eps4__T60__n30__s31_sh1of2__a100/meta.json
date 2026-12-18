@@ -1,0 +1,30 @@
+{
+  "kind": "g2_cue",
+  "is_synthetic": false,
+  "args": {
+    "model": "qwen25vl_7b",
+    "data": "refcoco",
+    "n": 30,
+    "seed": 31,
+    "eps": 4.0,
+    "alpha": 0.5,
+    "steps": 60,
+    "max_pixels": 1000000,
+    "margin": 0.1,
+    "modes": "bank,full",
+    "pool": 1000,
+    "smoke": false,
+    "tag": "_sh1of2",
+    "shard": "1/2"
+  },
+  "load": {
+    "load_s": 24.3,
+    "ckpt_layers": 60,
+    "fmt": "q25",
+    "visual_dtypes": [
+      "torch.bfloat16"
+    ],
+    "mem_GB": 6.44
+  },
+  "started": "2026-11-08T03:15:44.858432+00:00"
+}
